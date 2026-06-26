@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  /* Backgrounds */
+  --background: #0a0e1a;
+  --surface: #111827;
+  --surface-elevated: #1a2235;
+
+  /* Borders */
+  --border: #1e2d45;
+  --border-subtle: #162032;
+
+  /* Brand */
+  --accent: #00d4aa;
+  --accent-dim: #00d4aa26;
+  --accent-hover: #00efc0;
+
+  /* Long / Short */
+  --long: #22c55e;
+  --long-dim: #22c55e1a;
+  --short: #ef4444;
+  --short-dim: #ef44441a;
+
+  /* Text */
+  --text-primary: #f0f4f8;
+  --text-secondary: #8899aa;
+  --text-muted: #4a5e72;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-dim: var(--accent-dim);
+  --color-long: var(--long);
+  --color-long-dim: var(--long-dim);
+  --color-short: var(--short);
+  --color-short-dim: var(--short-dim);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --font-sans: 'Inter', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: var(--surface); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent); }
