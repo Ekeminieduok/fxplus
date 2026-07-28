@@ -24,11 +24,14 @@ export interface Indicators {
 }
 
 export interface AIObservation {
-  summary: string
+  recommendation: "long" | "short" | "wait"
+  confidence: "high" | "medium" | "low"
+  summary: string                         //response from sending chart data
   longReasoning: string
-  shortReasoning: string            //response from sending chart data
+  shortReasoning: string
   bias: "bullish" | "bearish" | "neutral"
 }
+
 
 export interface PairData {
   symbol: string
