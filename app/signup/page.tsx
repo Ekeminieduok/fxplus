@@ -3,7 +3,7 @@
 import { useState } from "react"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
-import { UserPlus, Loader2 } from "lucide-react"
+import { UserPlus, Loader2, Eye, EyeOff } from "lucide-react"
 import { useAuth } from "@/hooks/useAuth"
 
 
